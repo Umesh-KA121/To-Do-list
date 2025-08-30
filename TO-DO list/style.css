@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100%;
+}
+
+.container{
+    height: 90vh;
+    width: 40%;
+    background-color: yellow;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1vh;
+}
+
+.adding_todo{
+    height: 10vh;
+    width: 100%;
+    background-color: red;
+    padding: 1vh 0 1vh 0;
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.input_box{
+    height: 8vh;
+    width: 70%;
+    background-color: blue;
+}
+
+.add_btn{
+    height: 8vh;
+    width: 25%;
+    background-color: blueviolet;
+}
+
+.added_todo{
+    height: 80vh;
+    width: 100%;
+    background-color: brown;
+}
